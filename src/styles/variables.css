@@ -1,0 +1,15 @@
+:root {
+  --green: #245c3a;
+  --dark: #163d29;
+  --sage: #a5b99a;
+  --cream: #faf8f1;
+  --soft: #eff3e8;
+  --gold: #d5ad55;
+  --text: #252a25;
+  --muted: #6c746c;
+  --white: #fff;
+  --radius: 18px;
+  --shadow: 0 10px 30px rgb(22 61 41 / 8%);
+  --head: 'Manrope', system-ui, sans-serif;
+  --body: 'Inter', system-ui, sans-serif;
+}
