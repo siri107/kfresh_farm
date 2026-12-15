@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { motion, useScroll } from 'framer-motion';
 import { nav } from '../data/content.js';
-import logo from '../assets/images/logo.webp';
+
+const logo = '/logo.webp';
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);

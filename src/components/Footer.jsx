@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
 import { contact, nav, products, tel } from '../data/content.js';
 import { config } from '../config.js';
-import logo from '../assets/images/logo.webp';
+
+const logo = '/logo.webp';
 
 export default function Footer() {
   return (
