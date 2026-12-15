@@ -3,7 +3,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { motion, useScroll } from 'framer-motion';
 import { nav } from '../data/content.js';
 
-const logo = '/logo.webp';
+const logo = `${import.meta.env.BASE_URL}logo.webp`;
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);

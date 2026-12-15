@@ -29,6 +29,8 @@ While `formEndpoint` is empty it opens the visitor's email app; nothing is sent 
 
 `public/_redirects` (Netlify) and `public/.htaccess` (Apache) send all routes to `index.html`,
 including the old `.html` URLs, which redirect to the new pages.
+GitHub Pages deploys from the `main` branch via `.github/workflows/deploy.yml`; its workflow
+adds a `404.html` fallback so BrowserRouter routes continue to work on direct visits and refreshes.
 
 ## Content notes
 

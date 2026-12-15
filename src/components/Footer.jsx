@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { contact, nav, products, tel } from '../data/content.js';
 import { config } from '../config.js';
 
-const logo = '/logo.webp';
+const logo = `${import.meta.env.BASE_URL}logo.webp`;
 
 export default function Footer() {
   return (
